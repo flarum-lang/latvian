@@ -16,6 +16,8 @@ validation:
   boolean: 'Laukam :attribute ir jābūt patiesam vai nepatiesam.'
   distinct: 'Laukam :attribute ir dublēta vērtība.'
   exists: 'Atlasītais :attribute nav derīgs.'
+  file_too_large: ':attribute ir pārāk liels.'
+  file_upload_failed: 'Atribūtu :attribute neizdevās augšupielādēt.'
   filled: 'Laukam :attribute ir jābūt vērtībai.'
   in: 'Atlasītais :attribute nav derīgs.'
   not_in: 'Atlasītais :attribute nav derīgs.'
