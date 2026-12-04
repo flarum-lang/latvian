@@ -2,6 +2,17 @@ CHANGELOG
 =========
 
 
+2.0.3 (XXXX-XX-XX)
+------------------
+
+**General changes**:
+
+* Updated validation translations (2 added).
+
+
+All changes: [2.0.2...2.0.3](https://github.com/flarum-lang/latvian/compare/2.0.2...2.0.3).
+
+
 2.0.2 (2026-11-23)
 ------------------
 
