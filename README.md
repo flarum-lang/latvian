@@ -1,48 +1,97 @@
 # Latvian language pack for [Flarum](https://flarum.org/)
 
-[![Latest Stable Version](https://img.shields.io/github/v/release/flarum-lang/latvian?color=success&label=stable)](https://packagist.org/packages/flarum-lang/latvian) 
-[![License](https://img.shields.io/github/license/flarum-lang/latvian)](https://packagist.org/packages/flarum-lang/latvian) 
-[![Total Downloads](https://img.shields.io/packagist/dt/flarum-lang/latvian)](https://packagist.org/packages/flarum-lang/latvian/stats) 
-[![Monthly Downloads](https://img.shields.io/packagist/dm/flarum-lang/latvian)](https://packagist.org/packages/flarum-lang/latvian/stats) 
+[![Latest Stable Version](https://img.shields.io/packagist/v/flarum-lang/latvian?color=success&label=stable)](https://packagist.org/packages/flarum-lang/latvian)
+[![License](https://img.shields.io/packagist/l/flarum-lang/latvian)](https://packagist.org/packages/flarum-lang/latvian)
+[![Total Downloads](https://img.shields.io/packagist/dt/flarum-lang/latvian)](https://packagist.org/packages/flarum-lang/latvian/stats)
+[![Monthly Downloads](https://img.shields.io/packagist/dm/flarum-lang/latvian)](https://packagist.org/packages/flarum-lang/latvian/stats)
 
-This language pack contains Latvian translations for Flarum (compatible with `2.0.0` or newer) and popular extensions. Full list of supported extensions is available below.
+Latvian translations for Flarum and popular extensions ([full list](#translation-status)). Requires Flarum <!-- flarum-version-start -->`2.0.0`<!-- flarum-version-stop --> or newer.
+
+<!-- flarum-lines-start -->
+
+You are viewing the language pack for **Flarum 2.x**. You can check which version your forum uses on the dashboard of the admin panel.
+
+Does your forum use Flarum 1.x? [Go to the language pack for Flarum 1.x](https://github.com/flarum-lang/latvian/tree/master).
+
+<!-- flarum-lines-stop -->
+
+
+## Translating
+
+**[Translate to Latvian on Weblate](https://weblate.rob006.net/languages/lv/flarum2/)**
+
+Translations are made on Weblate, no coding or Git knowledge is needed. You can also open a pull request in [rob006-software/flarum-translations](https://github.com/rob006-software/flarum-translations/tree/flarum2) (`flarum2` branch, `translations/lv/` directory). Do not edit translation files in this repository, they are generated and your changes would be overwritten.
+
+
+## Maintainers
+
+<!-- maintainers-start -->
+
+**This language pack has no maintainer.** Nobody reviews its translations, and new versions are published automatically after about a week.
+
+If you speak this language and want to look after this language pack, write in [this discussion](https://discuss.flarum.org/d/27519-the-flarum-language-project).
+
+<!-- maintainers-stop -->
 
 
 ## Installation
 
-You can install language pack using [Composer](https://getcomposer.org/):
+With [Composer](https://getcomposer.org/), in the directory of your forum:
+
+<!-- install-command-start -->
 
 ```console
 composer require "flarum-lang/latvian:*"
 ```
 
-Then enable extension in admin panel of your Flarum.
+<!-- install-command-stop -->
+
+With [Extension Manager](https://github.com/flarum/extension-manager): find `flarum-lang/latvian` in the admin panel and install it.
+
+Then enable the language pack in the admin panel. You can make it the default language on the *Basics* page.
 
 
 ## Updating
 
-You can update language pack using [Composer](https://getcomposer.org/):
-
 ```console
 composer update flarum-lang/latvian
-```
-
-Then clear the cache:
-
-```console
 php flarum cache:clear
 ```
 
+Extension Manager clears the cache by itself.
 
-## Translation status for Flarum core
+
+## Unstable version
+
+The unstable version has the newest translations, before they are reviewed and released. Install it with Composer:
+
+<!-- unstable-command-start -->
+
+```console
+composer require "flarum-lang/latvian:1.x-dev|2.x-dev"
+php flarum cache:clear
+```
+
+<!-- unstable-command-stop -->
+
+To go back to stable releases, run the command from [Installation](#installation) and clear the cache.
+
+
+## Problems and suggestions
+
+Report them in [GitHub issues](https://github.com/flarum-lang/latvian/issues) or on the [forum](https://discuss.flarum.org/d/40199).
+
+
+## Translation status
+
+### Flarum core
 
 | Component | Status |
 | --- | --- |
 | [Core](https://github.com/flarum/flarum-core) | [![Translation status](https://weblate.rob006.net/widgets/flarum2/lv/core/svg-badge.svg)](https://weblate.rob006.net/projects/flarum2/core/lv/) |
 | Validation | [![Translation status](https://weblate.rob006.net/widgets/flarum2/lv/validation/svg-badge.svg)](https://weblate.rob006.net/projects/flarum2/validation/lv/) |
 
-
-## Translation status for official extensions
+### Official extensions
 
 <!-- flarum-extensions-list-start -->
 
@@ -67,8 +116,7 @@ php flarum cache:clear
 
 <!-- flarum-extensions-list-stop -->
 
-
-## Translation status for Friends of Flarum extensions
+### Friends of Flarum extensions
 
 <!-- fof-extensions-list-start -->
 
@@ -81,8 +129,7 @@ php flarum cache:clear
 
 <!-- fof-extensions-list-stop -->
 
-
-## Translation status for community extensions
+### Community extensions
 
 <!-- various-extensions-list-start -->
 
@@ -100,11 +147,18 @@ php flarum cache:clear
 
 <!-- various-extensions-list-stop -->
 
+### Premium extensions
+
+<!-- premium-extensions-list-start -->
+
+| Extension | Status |
+| --- | --- |
+
+<!-- premium-extensions-list-stop -->
+
 
 ## Credits
 
-This language pack is part of [Flarum translations collective](https://github.com/rob006-software/flarum-translations).
+This language pack is part of the [Flarum translations collective](https://github.com/rob006-software/flarum-translations).
 
-Translation for Day.js comes from the [source](https://github.com/iamkun/dayjs/blob/v1.11.23/src/locale/lv.js).
-
-Translation for `validation.yml` is based on [Laravel translations](https://github.com/Laravel-Lang/lang/blob/8.1.3/src/lv/validation.php).
+Translations of dates come from [Day.js](https://github.com/iamkun/dayjs/blob/v1.11.23/src/locale/lv.js).
